@@ -29,12 +29,12 @@ export default function TermsPage() {
 
       <h2>3. Authorized Execution Under LOA</h2>
       <p>
-        ZOBA compiles verified Google Hotels breach dossiers and submits formal
-        Partner-Offer opt-out requests or wholesale compliance takedown filings
-        strictly under a signed Letter of Authorization (LOA) from the
-        property&apos;s General Manager or Owner. Final supplier disconnection and
-        contract enforcement remain governed by the property&apos;s underlying
-        commercial agreements.
+        ZOBA compiles verified public rate-breach dossiers and submits formal
+        Partner-Offer opt-out requests or wholesale compliance filings strictly
+        under a signed Letter of Authorization (LOA) from the property&apos;s
+        General Manager or Owner. Final feed restrictions and contract
+        enforcement remain governed by the property&apos;s underlying commercial
+        agreements.
       </p>
     </div>
   );

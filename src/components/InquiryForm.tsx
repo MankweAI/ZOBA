@@ -69,9 +69,9 @@ export function InquiryForm() {
   return (
     <div id="request-audit" className="inquiry-band">
       <div className="inquiry-copy">
-        <h3>Request your free live parity check</h3>
+        <h3>Request your free rate parity check</h3>
         <p>
-          Send your property details to receive a timestamped Google Hotels leak
+          Send your property details to receive a timestamped Google leak
           summary across upcoming stay dates—plus our 1-page Letter of
           Authorization if you want us to shut them down.
         </p>
@@ -85,8 +85,8 @@ export function InquiryForm() {
             </div>
             <p className="inquiry-success-body">
               We have recorded your request for <strong>{email.trim()}</strong>.
-              We will reply with a timestamped Google Hotels leak summary and
-              our 1-page LOA, or you can open an email draft directly below.
+              We will reply with a timestamped Google leak summary and our
+              1-page LOA, or you can open an email draft directly below.
             </p>
             <div className="inquiry-success-actions">
               <a
@@ -162,7 +162,7 @@ export function InquiryForm() {
               className="inquiry-submit-btn"
             >
               <span>
-                {submitting ? "Sending request..." : "Request free parity check"}
+                {submitting ? "Sending request..." : "Request free rate parity check"}
               </span>
             </button>
 

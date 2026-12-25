@@ -13,7 +13,7 @@ const WALKTHROUGH_STAGES: WalkthroughStage[] = [
     id: "stage-1",
     num: "01",
     tag: "Daily parity radar",
-    heading: "Spot live undercuts on Google Hotels",
+    heading: "Spot live undercuts on Google",
     explanation:
       "We scan 10 rolling check-in windows daily—covering near-term weekends and 30 to 90 day peak dates—comparing your official direct website rate side-by-side against every OTA and metasearch bidder.",
     image: "/captures/stage1-parity-radar.png",
@@ -35,7 +35,7 @@ const WALKTHROUGH_STAGES: WalkthroughStage[] = [
     tag: "Wholesaler trace",
     heading: "Unmask the leaking wholesale bedbank",
     explanation:
-      "For contracted OTAs like Booking.com or Expedia, we escalate Partner-Offer opt-outs directly under your LOA. For uncontracted rogue sites like Vio.com, we send your reservations desk a one-click refundable test-booking link to extract the exact supplier voucher reference.",
+      "For contracted OTAs like Booking.com or Expedia, we escalate Partner-Offer opt-outs directly under your LOA. For price aggregators like Vio.com or ZenHotels, we send your reservations desk a one-click refundable test-booking link to extract the exact bedbank voucher reference.",
     image: "/captures/stage3-wholesaler-trace.png",
     alt: "Printed Wholesale Voucher Trace sheet (Case #ZB-409) on a dark wooden desk beside a pen and yellow highlighter, showing Vio.com unmasked to Hotelbeds Ref #HB-88412 over a signed Letter of Authorization.",
   },
@@ -45,7 +45,7 @@ const WALKTHROUGH_STAGES: WalkthroughStage[] = [
     tag: "Compliance closure",
     heading: "Shut down the leak and verify removal",
     explanation:
-      "We file the breach dossier with the bedbank’s parity compliance desk or OTA market manager, follow up every 48 to 72 hours until resolved, and re-scan Google Hotels to confirm your direct rate holds clean parity.",
+      "We file the breach dossier with the bedbank’s rate-integrity compliance desk or OTA market manager, follow up every 48 to 72 hours until resolved, and re-scan Google to confirm your direct rate holds clean parity.",
     image: "/captures/stage4-takedown-closed.png",
     alt: "Post-takedown verification log showing Vio.com status changed to Removed, Official Site restored as lowest rate on Google Hotels at R 12,211/night, and estimated monthly direct margin protected.",
   },

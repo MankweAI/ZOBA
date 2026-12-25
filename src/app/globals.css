@@ -232,7 +232,7 @@ main {
 }
 
 .hero-title {
-  font-size: clamp(31px, 3.05vw, 42px);
+  font-size: clamp(38px, 3.05vw, 52px);
   font-weight: 700;
   letter-spacing: -0.028em;
   line-height: 1.1;
@@ -249,7 +249,7 @@ main {
   font-size: 16px;
   line-height: 1.62;
   color: #cbd5e1;
-  max-width: 500px;
+  max-width: 550px;
   margin-bottom: 28px;
 }
 

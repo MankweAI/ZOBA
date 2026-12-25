@@ -11,11 +11,10 @@ export default function PrivacyPage() {
 
       <h2>1. Zero PMS Credentials or Guest PII</h2>
       <p>
-        ZOBA monitors public Google Hotels rate telemetry alongside minimal B2B
-        contact information supplied voluntarily by hotel General Managers,
-        Owners, or Revenue Directors. We never request PMS passwords,
-        booking-engine credentials, payment card storage, or guest personal
-        information.
+        ZOBA monitors public Google rate telemetry alongside minimal B2B contact
+        information supplied voluntarily by hotel General Managers, Owners, or
+        Revenue Directors. We never request PMS passwords, booking-engine
+        credentials, payment card storage, or guest personal information.
       </p>
 
       <h2>2. POPIA Confidentiality &amp; Purpose Limitation</h2>

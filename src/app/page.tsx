@@ -4,7 +4,7 @@ import { InquiryForm } from "@/components/InquiryForm";
 const POSITIONING_CARDS = [
   {
     title: "Zero logins or site changes",
-    body: "We never ask for PMS passwords, booking-engine access, or website scripts. Everything starts from public Google Hotels data and runs under a simple 1-page Letter of Authorization.",
+    body: "We never ask for PMS passwords, booking-engine access, or website scripts. Everything starts from public Google data and runs under a simple 1-page Letter of Authorization.",
   },
   {
     title: "Free live leak check first",
@@ -18,16 +18,16 @@ const POSITIONING_CARDS = [
 
 const BLIND_SPOT_COLS = [
   {
-    title: "Wholesale inventory escapes onto public search",
-    body: "Contracted net and package rates move through B2B bedbanks like Hotelbeds and WebBeds. When a downstream sub-agent dumps those rooms onto Vio.com or Etrip.net, nobody at your front desk gets notified.",
+    title: "Wholesale discounts escape to aggregators",
+    body: "Contracted net and package rates move through B2B bedbanks like Hotelbeds and WebBeds. When a sub-agent leaks those discounts onto price aggregators like Vio.com or ZenHotels, nobody at your front desk gets notified.",
   },
   {
     title: "Your partner OTAs silently demote you",
-    body: "Booking.com and Expedia crawl Google Hotels continuously. When a rogue reseller beats your rate, major OTAs either activate Partner Offers to undercut you too or push your property down in discovery results.",
+    body: "Booking.com and Expedia crawl Google continuously. When a price aggregator undercuts your website, your partner OTAs either activate Partner Offers to match the leak or push your property down in discovery results.",
   },
   {
     title: "Peak-season rate hikes widen the gap",
-    body: "Dynamic summer and safari BAR increases outpace static wholesale rates signed months earlier—turning a quiet B2B allotment into a 20% to 35% public undercut overnight.",
+    body: "Dynamic summer and safari BAR increases outpace static wholesale rates signed months earlier—handing price aggregators a 20% to 35% public discount against your own website overnight.",
   },
 ];
 
@@ -35,7 +35,7 @@ const DELIVERABLE_ITEMS = [
   {
     num: "01 · Sample dossier",
     title: "Inspect the one-page breach sheet",
-    body: "Review the sample output showing how live Google Hotels gaps, matched cancellation and meal terms, and recommended takedown paths are compiled.",
+    body: "Review the sample output showing how live Google gaps, matched cancellation and meal terms, and recommended takedown paths are compiled.",
   },
   {
     num: "02 · 24-hour check",
@@ -53,17 +53,17 @@ const FAQ_ITEMS = [
   {
     question: "Do you need PMS logins or booking-engine access?",
     answer:
-      "No. Everything starts from public Google Hotels rate telemetry and runs under a simple 1-page Letter of Authorization (LOA). Zero PMS passwords, website scripts, or operational changes.",
+      "No. Everything starts from public Google rate telemetry and runs under a simple 1-page Letter of Authorization (LOA). Zero PMS passwords, website scripts, or operational changes.",
   },
   {
     question: "Do we have to change our website rates or switch systems?",
     answer:
-      "No. Your direct booking flow and pricing stay completely untouched. ZOBA only isolates and shuts down unauthorized third-party OTA Partner Offers and rogue wholesale bedbank resellers undercutting your published direct rate.",
+      "No. Your direct booking flow, pricing, and partner contracts stay untouched. ZOBA only cuts off leaked B2B wholesale feeds feeding zero-value price aggregators and Partner-Offer overrides undercutting your direct rate.",
   },
   {
-    question: "How do you stop uncontracted sites like Vio.com or Etrip.net?",
+    question: "How do you stop price aggregators like Vio.com or ZenHotels?",
     answer:
-      "We filter strictly for matched terms (same dates, occupancy, cancellation policy, and breakfast inclusions), trace the underlying supplier voucher via a quick refundable test booking with your reservations desk, and file formal compliance takedowns with the leaking bedbank.",
+      "Aggregators bring zero new demand—they simply intercept guests already searching your hotel by name. We match exact booking terms, extract the supplier voucher via a quick refundable test booking with your reservations desk, and enforce package-only compliance with the leaking bedbank.",
   },
   {
     question: "Which properties qualify for a ZOBA parity check?",
@@ -90,20 +90,20 @@ export default function HomePage() {
         <div className="container hero-content">
           <div className="hero-left">
             <h1 className="hero-title">
-              Guests search your hotel by name.
+			  Your wholesale rates leaked.
               <span className="hero-title-accent">
-                A stranger sets the rate.
+                Your discounts are public.
               </span>
             </h1>
 
             <p className="hero-subtitle">
-              Unauthorized OTAs are offering your guests cheaper rates on Google
-              Hotels. We trace and close the leaks at source.
+              Price aggregators intercept your guests with leaked wholesale
+              rates. We trace and close the leaks.
             </p>
 
             <div className="hero-actions">
               <a href="#request-audit" className="hero-btn-primary">
-                <span>Request your free live parity check</span>
+                <span>Request your free rate parity check</span>
               </a>
             </div>
           </div>
@@ -127,9 +127,9 @@ export default function HomePage() {
 
         <div className="contrast-break-wrap">
           <h2 className="contrast-statement">
-            You won the guest.{" "}
+            Keep your partners. Close the leak.{" "}
             <span className="contrast-statement-accent">
-              Protect your rate.
+              Protect your rates.
             </span>
           </h2>
 
@@ -166,12 +166,12 @@ export default function HomePage() {
         <div className="container section-foreground">
           <span className="section-label">The blind spot</span>
           <h2 className="section-title">
-            Your reservations team is blind to rate undercuts
+            Your reservations team is blind to the leaks
           </h2>
           <p className="section-lead">
-            Your team checks direct availability and contracted OTA extranets, not
-            what rogue resellers are quoting next to your
-            name on Google Hotels.
+            Your team checks direct availability and contracted OTA extranets,
+            not the leaked wholesale discounts price aggregators are quoting
+            next to your name on Google.
           </p>
 
           <div className="editorial-cols">
@@ -189,7 +189,7 @@ export default function HomePage() {
         <div className="container">
           <span className="section-label">Takedown walkthrough</span>
           <h2 className="section-title">
-            From live Google Hotels leaks to verified closure
+            From live Google leaks to verified closure
           </h2>
           <p className="section-lead">
             Everything runs from public rate telemetry and a one-page Letter of
