@@ -3,7 +3,7 @@
 
 - **Document Role:** Master Single Source of Truth (SSOT) & Execution Guide (supersedes the legacy ZOBA Speedpoint Fee Audit business model)
 - **Brand & Domain:** `ZOBA` (`zoba.co.za` · `parity@zoba.co.za`)
-- **Date Locked:** December 14, 2026 *(Updated December 26, 2026 — messaging, skip-tracing & completed site pivot)*
+- **Date Locked:** December 14, 2026 *(Updated December 27, 2026 — sub-agent compliance moat, ZA-only geo proof, zero-float escalation & churn defense)*
 - **Operating Model:** Cold-Email-Only Acquisition · Zero Zoom Calls · Zero Upfront Confidential Data · Zero PMS/OAuth Logins · R0 Initial Validation Budget
 
 ---
@@ -23,9 +23,9 @@ Every prior concept was stress-tested against solo-founder constraints (cold ema
 ### The Winning Geometry: "Leaked Wholesale Discounts + Aggregator Interception"
 **ZOBA Rate-Parity Protection** passes every single filter simultaneously:
 1. **100% Public Proof Upfront:** A hotel's direct website price (`[Official site]`) and competing OTA/aggregator prices (`Vio.com`, `ZenHotels`, `Etrip.net`, `Traveloka`, `Booking.com`, `Trip.com`, etc.) sit side-by-side publicly right inside **Google Search & Maps** (powered by Google Hotels). Cold Email #1 attaches undeniable, live Rand proof with **zero confidential documents** and **zero logins**.
-2. **Accurate Villain & Upstream Chokepoint (`"Keep Your Partners. Close the Leak."`):** Downstream price aggregators (`Vio.com`, `ZenHotels`, `Etrip.net`, `Bluepillow`) and foreign meta-OTAs are **not** "unauthorized hackers"—they pull contracted B2B package discounts from wholesale bedbanks (`Hotelbeds`, `WebBeds`, `RateHawk`) and surface them room-only on branded Google searches. Because price aggregators bring **zero incremental demand** and force `Booking.com`/`Expedia` to activate `Partner Offers` or demote the hotel's rank, ZOBA frames aggregators clearly as zero-value search interceptors—while keeping the hotel's legitimate tour operators and partner OTAs intact.
+2. **Accurate Villain & Upstream Chokepoint (`"Keep Your Partners. Close the Leak."`):** Downstream price aggregators (`Vio.com`, `ZenHotels`, `Etrip.net`, `Bluepillow`) and foreign meta-OTAs are **not** "unauthorized hackers"—they pull contracted B2B package discounts via **downstream sub-agents** connected to wholesale bedbanks (`Hotelbeds`, `WebBeds`, `RateHawk`) and surface them room-only on branded Google searches. Bedbanks cannot simply flip a blind global API switch without breaking legitimate tour operators; they must **issue formal compliance warnings (or apply surgical `Hotel_ID × Sub-Agent_API_Key` blocks)**—and will only do so when handed full, matched-term breach proof. Because price aggregators bring **zero incremental demand** and force `Booking.com`/`Expedia` to activate `Partner Offers` or demote the hotel's rank, ZOBA frames aggregators clearly as zero-value search interceptors—while keeping legitimate tour operators and partner OTAs intact.
 3. **Buyer Language Rule (`"Google"` vs. `"Google Hotels"`):** Never frame the problem as *"on Google Hotels"* in outward-facing buyer copy—many GMs mistake `"Google Hotels"` for a low-traffic niche tab (`google.com/travel`). Frame it as **when guests search your hotel by name on Google** (where the Knowledge Panel lives and where `Booking.com` crawls parity), treating Google Hotels strictly as our public X-ray layer.
-4. **Zero Daily Alert Fatigue (Managed Takedown Deliverable):** Hotel General Managers hate daily spreadsheets that create homework. ZOBA does not just send noisy alerts — under a 1-page Letter of Authorization (LOA), ZOBA **monitors rates daily, traces the leaking bedbank voucher, enforces package-only compliance and OTA Partner-Offer opt-outs on the hotel's behalf, re-verifies closure, and sends a clean monthly executive scoreboard.**
+4. **Zero Daily Alert Fatigue & Anti-DIY Compliance Proof Moat:** Hotel General Managers hate daily spreadsheets that create homework—and quickly learn that a casual 1-line WhatsApp to a bedbank rep stalls without sub-agent-level proof. Under a 1-page Letter of Authorization (LOA), ZOBA **monitors ZA parity daily, compiles the full matched-term breach dossier, files and chases formal compliance warnings/blocks with bedbanks and OTAs (triggering a 1-click refundable test booking only if a bedbank demands a voucher reference in writing), re-verifies closure, and sends a clean monthly executive scoreboard.**
 
 ### Positioning Statement
 > **ZOBA stops price aggregators from intercepting your guests with leaked wholesale discounts.** Built for independent 4★ and 5★ South African hotels, wine estates, and luxury lodges: keep your partners, close the upstream bedbank leaks, and protect your direct rates—without PMS logins, website changes, or daily inbox noise.
@@ -70,6 +70,12 @@ Before locking this pivot, we ran a strictly read-only live smoke test across **
 3. **Stale Google Hotels direct feeds are a bonus wedge:** *The Winchester Hotel* showed a stale R 9,720 Non-Ref feed on Google Hotels that failed to exist live on Profitroom (pushing direct guests to R 10,800) — widening the real gap against Vio.com to `-38.2%`.
 4. **Strict apples-to-apples filtering is mandatory:** Comparing a refundable direct rate against a non-refundable OTA rate without verification destroys credibility with Revenue Managers.
 
+### Follow-Up Empirical Checks (Verified Live — Dec 26–27, 2026)
+1. **Cross-Country Geo Check (`gl=za` vs. `gl=gb` vs. `gl=us` — 4 SA Properties, Feb 10–12, 2027):**  
+   Testing *The Marine*, *Le Franschhoek*, *The Peech*, and *Turbine* across ZA, UK, and US Google market parameters proved **`3 / 4` properties showed equal or lower OTA rates right inside `gl=za`** (*Marine*: `za.Bluepillow` R11,504 in ZA vs. `Vio` R12,288 in GB/US; *Peech*: R5,294 in ZA/GB vs. clean parity in US; *Turbine*: identical across all 3; *Le Franschhoek*: `Traveloka` R5,028 [-20.7%] in GB/US vs. `Vio` R5,128 [-19.1%] already visible in ZA). **Verdict: Cross-country geo scanning is unnecessary—`ZA`-only monitoring catches the leaks at 4× lower API cost.**
+2. **Pre-Payment Checkout Disclosure Check (`Vio.com` & `Etrip.net`):**  
+   Walking *Le Franschhoek* (`Feb 10–12, 2027`) through to `secure.vio.com/checkout/...` and `search.etrip.net` confirmed **neither platform discloses the upstream bedbank or fulfillment partner before payment**. `Vio.com` withholds room details (`"Full room details shown after booking"`), names only `FindHotel B.V.` as Merchant of Record, and hides the supplier behind generic `"Offer Provider"` Terms; `Etrip.net` has no checkout of its own and redirects straight to `Vio.com`. **Verdict: Checkout fine print cannot replace a proof-of-origin booking when a bedbank demands one.**
+
 ---
 
 ## 3. Target Market (ICP), Economics & Competitive Reality
@@ -111,18 +117,15 @@ All plans are **no-lock-in monthly ZAR subscriptions** (EFT invoice or Paystack 
 - **Continuous Parity Radar:** Automated daily Google Hotels checks across **10 rolling future check-in windows** (`+7d, +14d, +21d, +30d, +45d, +60d, +75d, +90d` + 2 peak weekend windows).
 - **Strict Apples-to-Apples Breach Engine:** Filters out non-refundable/room-only false positives; triggers only on verified **`>= 8%` (or `>= R500/night`)** disparities.
 - **Automated Contracted-OTA Escalations:** Under signed 1-page LOA, ZOBA emails `Booking.com` / `Expedia` / `Agoda` Market Managers to opt out of `Booking.Basic` / Partner Offers and restore parity, chasing every 48 hours until verified closed.
-- **Wholesale Bedbank Takedown Kit & Compliance Filing (Zero Card-Float):** For price aggregators and downstream meta-OTAs (`Vio.com`, `ZenHotels`, `Etrip.net`, `Traveloka`, `Trip.com`), ZOBA sends the hotel's **Reservations Manager** (not the GM) a 1-click pre-filled link to place & immediately cancel 1 refundable test night. The moment Reservations replies with the 1-line voucher/wholesaler reference (`Hotelbeds #...` / `WebBeds`), ZOBA files and chases the formal package-only compliance notice with the bedbank until the leaked wholesale rate is removed (and the site either reverts to full BAR retail parity or drops off Google).
-- **Zero Daily Spam — Monthly Executive Scoreboard:** 1 clean monthly PDF/email to the GM showing: *Leaks Detected → Wholesalers Unmasked → Takedowns Closed → Estimated Direct Margin Protected (ZAR).*
+- **Wholesale Bedbank Compliance Filing (Bedbank-First, Zero Unnecessary Test Bookings):** For price aggregators (`Vio.com`, `ZenHotels`, `Etrip.net`, `Traveloka`, `Trip.com`), ZOBA first submits the complete Breach Dossier (Google search screenshot + aggregator Deal Details screenshot + matched-terms table + signed LOA + Property ID) directly to the hotel's **1–2 known bedbank Account Managers / Compliance Desks** requesting a formal warning or surgical `Hotel_ID × Sub-Agent_API_Key` block. Only if a bedbank demands a reservation reference in writing does ZOBA forward that compliance request to the hotel's **Reservations Manager** with a 1-click refundable test-booking link to pull the voucher ID.
+- **Zero Daily Spam — Monthly Executive Scoreboard:** 1 clean monthly PDF/email to the GM showing: *Checks Executed (300+/mo) → Leaks & Failovers Caught → Compliance Warnings/Blocks Closed → Estimated Direct Margin Protected (ZAR).*
 
-### Tier 2 — Zero-Touch Concierge Takedowns (`R4,500 / month` per property)
-*Unlocked once cash flow supports a dedicated corporate virtual card float:*
-- Everything in Tier 1, **plus:**
-- **ZOBA-Executed Refundable Test Bookings:** ZOBA places and cancels refundable test bookings itself (capped at `2` test bookings/property/month on 1-night refundable dates), requiring only a 1-line voucher confirmation from Reservations.
-- **Multi-Source-Market Geo-Scans:** Checks parity from **ZA, UK, DE, and US** shopper geos (catching geo-fenced overseas wholesale leaks invisible from a South African IP).
-- **Priority 24-Hour Post-Takedown Re-Verification.**
+### Tier 2 — Zero-Touch Concierge (`R4,500 / month`) & Keep-Alive Step-Down (`R950 / month`)
+- **Tier 2 Concierge (`R4,500 / mo`, unlocked once cash flow funds a dedicated virtual card float):** Everything in Tier 1, plus ZOBA executes and cancels refundable trace bookings itself (`<= 2/property/month`) with priority 24-hour re-verification.
+- **Clean-Parity "Radar Keep-Alive" Step-Down (`R950 / mo`):** For single properties showing 90 consecutive clean days (`0` leaks), offer a `R950/mo` continuous-monitoring watchdog (`~R4.44/mo` API cost = `99.5%` gross margin) with pay-on-reemergence takedown reactivation—preventing 4–6 month clean-slate churn.
 
-### Multi-Property Group Pricing (3–25 Properties)
-- **3–9 properties:** `R1,950 / property / month` (Tier 1) — e.g., a 5-property collection = `R9,750/mo` MRR from one single Group Revenue Director email thread.
+### Multi-Property Group Pricing & LTV Reality
+- **3–9 properties:** `R1,950 / property / month` (Tier 1) — e.g., a 5-property collection = `R9,750/mo` MRR from one Group Revenue Director thread. **Groups retain 12–24+ months** because at least 1–3 properties see active seasonal leaks or Partner-Offer creep every month (whereas single properties realistically average `4–9 months` / `R10k–R22k` LTV unless stepped down).
 - **10+ properties:** Custom group retainer (`R1,500–R1,750 / property / month`).
 
 ---
@@ -132,33 +135,36 @@ All plans are **no-lock-in monthly ZAR subscriptions** (EFT invoice or Paystack 
 ### Async Onboarding (<5 Minutes, Zero Zoom)
 Once a GM replies `"Yes, let's get this cleaned up"`:
 1. Send invoice/payment link + **1-page digital Letter of Authorization (LOA)** authorizing ZOBA to report rate disparities and wholesale redistribution breaches on the property's behalf.
-2. Collect **4 lightweight inputs** (zero PMS credentials, zero bank data):
+2. Collect **5 lightweight inputs** (zero PMS credentials, zero bank data):
    - Property Name & Direct Website URL
-   - OTA Market Manager email(s) (Booking.com / Expedia / Agoda — optional if unknown)
-   - Reservations Manager name & email (for 1-line voucher lookup on price aggregators)
+   - Contracted Wholesale Bedbanks + Property Codes / Account Manager emails (`1–2` bedbanks, e.g., Hotelbeds / WebBeds / RateHawk)
+   - OTA Market Manager email(s) (`Booking.com` / `Expedia` / `Agoda` — optional if unknown)
+   - Reservations Manager name & email (only pinged if a bedbank demands a voucher ref in writing)
    - GM / Owner email (for monthly executive scoreboard + urgent closures)
 
 ### Takedown State Machine
 
 ```text
-[DAILY SCAN] ──(Gap < 8% or Rate-Tier Mismatch)──> [LOG CLEAN / NO ALERT]
+[DAILY SCAN (ZA)] ──(Gap < 8% or Rate-Tier Mismatch)──> [LOG CLEAN / NO ALERT]
      │
 (Confirmed Apples-to-Apples Breach >= 8% or >= R500/night)
      │
      ├──► PATH A: Contracted OTA (Booking.com / Expedia / Agoda)
-     │       1. Capture timestamped Google Hotels + direct screenshot
+     │       1. Capture timestamped Google + OTA screenshot
      │       2. Send formal Breach / Partner-Offer Opt-Out email to Market Manager (CC Reservations)
      │       3. Auto-chase every 48h until resolved
-     │       4. Re-scan Google Hotels → Verify parity restored → Status: CLOSED
+     │       4. Re-scan Google → Verify parity restored → Status: CLOSED
      │
-     └──► PATH B: Price Aggregator / Downstream Wholesale Leak (Vio.com / ZenHotels / Etrip.net / Traveloka)
-             1. Capture timestamped screenshot + verify Free Cancellation date exists
-             2. Ping Reservations Manager with 1-click refundable Test Booking link
-             3. Reservations books & cancels within free window → replies with 1-line supplier voucher ID
-                (e.g., "Hotelbeds Ref #88412" or "WebBeds / Sunhotels")
-             4. ZOBA compiles Breach Dossier (Screenshot + Voucher ID + LOA) → files directly
-                with Bedbank Parity Compliance Desk requesting sub-agent API key restriction for property
-             5. Auto-chase every 72h + re-scan Google Hotels → Verify leak closed (parity restored or site removed) → Status: CLOSED
+     └──► PATH B: Price Aggregator / Sub-Agent Leak (Vio.com / ZenHotels / Etrip.net / Traveloka)
+             1. Capture timestamped Google + Deal Details modal screenshots (matched Free Cancel & meals)
+             2. Compile Breach Dossier (Screenshots + Matched-Terms Table + LOA + Bedbank Property ID)
+                → Email hotel's 1–2 Bedbanks requesting formal Sub-Agent Warning / Property-Level Block
+             3. IF bedbank resolves off dossier alone → Re-scan Google → Status: CLOSED (0 test bookings!)
+                IF bedbank demands Proof of Origin in writing:
+                  a. Forward bedbank's written compliance request + 1-click refundable Test Booking link to Reservations
+                  b. Reservations books & cancels within free window → replies with supplier Voucher ID
+                  c. Submit Voucher ID to Bedbank Compliance → chase every 72h for sub-agent warning /
+                     Hotel_ID × Sub-Agent_API_Key block → Re-scan Google → Status: CLOSED
 ```
 
 ### Strict Anti-False-Positive & Screening Rules
@@ -225,11 +231,11 @@ Read-only audit of our 12 priced blueprint properties revealed why scraping `/te
 >
 > Your official website is showing **R`{Official}`/night** (Free cancellation + breakfast), while **price aggregator `{Cheapest OTA}` is quoting the same terms right underneath it for R`{OTA Price}`/night** — a **R`{Gap}`/night (`-{Pct}%`) leaked discount** *(screenshot attached)*.
 >
-> Usually this happens when a wholesale bedbank sub-agent leaks a private net/package discount onto public search — intercepting guests who already searched your hotel by name and forcing Booking.com to match or demote your listing.
+> Usually this happens when a downstream sub-agent connected to a wholesale bedbank leaks a private net/package discount onto public search — intercepting guests who already searched your hotel by name and forcing Booking.com to match or demote your listing. Because `Hotelbeds` and `WebBeds` can't cut off legitimate tour operators blindly, a quick note to your rep usually stalls: their compliance desk requires a full matched-term breach dossier (and booking proof when needed) before issuing a sub-agent warning or property block.
 >
-> We built **ZOBA** specifically for independent South African hotels & lodges: keep your partners, close the leak, and protect your rates. We monitor your pricing daily, trace the exact supplier voucher behind `{Cheapest OTA}`, and enforce package-only compliance with Hotelbeds, WebBeds, or Booking.com on your behalf — no PMS login, no website changes, and no daily spreadsheets.
+> We built **ZOBA** specifically for independent South African hotels & lodges: keep your partners, close the leak, and protect your rates. We monitor your pricing daily, compile and file the compliance dossier, chase the bedbank or Booking.com until closed, and stop repeat sub-agents from re-emerging — no PMS login, no website changes, and no daily spreadsheets.
 >
-> Want me to run a quick trace on this `{Cheapest OTA}` leak for you (no call needed — happy to handle over email)?
+> Want me to email over our 1-page breakdown and handle the `{Cheapest OTA}` compliance filing for you (no call needed — happy to handle over email)?
 >
 > Best,
 > `{Your Name}`
@@ -334,12 +340,21 @@ Read-only audit of our 12 priced blueprint properties revealed why scraping `/te
 
 | Section | Legacy Speedpoint Copy | Implemented Wholesale-Leak Copy & Visual |
 |---|---|---|
-| **`#overview` (Hero)** | Swapped Speedpoints & `hero-zoba-speedpoint.jpg` | **Headline:** *"Your wholesale rates leaked. [amber: Your discounts are public.]"* **Subtitle:** *"Price aggregators intercept your guests with leaked wholesale rates. We trace and close the leaks."* **CTA:** `Request your free rate parity check` · **Background:** `/hero-zoba-hotel.jpg` (dusk Cape Winelands pavilion). |
+| **`#overview` (Hero)** | Swapped Speedpoints & `hero-zoba-speedpoint.jpg` | **Headline:** *"Your wholesale rates leaked. [amber: Your discounts are public.]"* **Subtitle:** *"Price aggregators intercept your guests with leaked wholesale rates. We trace and close the leaks."* **CTA:** `Request your free rate parity check` *(secondary `Watch 60-second walkthrough` prototype reserved in `HeroWalkthroughModal.tsx` until post-Wave 1)* · **Background:** `/hero-zoba-hotel.jpg` (blackened-gunmetal architectural pipe leaking molten gold onto dark slate, framed uncropped bottom-right). |
 | **`#positioning` (3 Hairline Cards)** | *Keep your bank. Keep your machines. Fix what is billed.* | **Statement:** *"Keep your partners. Close the leak. [amber: Protect your rates.]"* 3 cards: (1) Zero logins or site changes, (2) Free live leak check first, (3) Done-for-you takedowns. |
 | **`#blindspot`** | *Why your accounting team can't see this* | **Heading:** *"Your reservations team is blind to the leaks."* 3 editorial columns: (1) Wholesale discounts escape to aggregators (`Vio.com` / `ZenHotels`), (2) Your partner OTAs silently demote you, (3) Peak-season rate hikes widen the gap. |
 | **`#walkthrough` (4 Realistic Captures)** | 4 speedpoint/statement stages | **Stage 1:** `stage1-parity-radar.png` (Spot live undercuts on Google) · **Stage 2:** `stage2-term-match.png` (Filter out false positives before acting) · **Stage 3:** `stage3-wholesaler-trace.png` (Unmask leaking bedbank via printed voucher trace) · **Stage 4:** `stage4-takedown-closed.png` (Shut down leak & verify removal). |
 | **`#dossier`** | Speedpoint recovery pack | Standalone `dossier-parity-pack.png` Breach dossier sheet (updated with current uppercase `ZOBA` amber-circle pill badge). |
 | **`#request-audit`** | 6 acquiring bank pills + `audits@` | Simplified 2-field **Request your free rate parity check** form (`Property or hotel group` + `Your work email`, zero region/engine pills, centered `70%` submit button, `parity@zoba.co.za`). |
+
+### Reserved Post-Validation Asset: 60-Second Hybrid Walkthrough Video
+*(Deferred until after Wave 1–2 hotel GM conversations confirm real replies and Client #1–2 revenue; Cut 1 browser prototype lives in `HeroWalkthroughModal.tsx`.)*
+- **Design Rule:** Emulate the **real-life Google search experience** (never a dark-mode SaaS dashboard UI). Use subtle inline micro-tags (`Direct brand search`, `Direct BAR`, `-R 2,893 (-23.7%)`, `Matches leak`) synced to a single clean bottom subtitle bar, with a brief `2s` dark bridge between white screen scenes and dark industrial motion scenes.
+- **Production Split (Zero Garbled AI UI Text):**
+  1. **Cut 1 (`0:00–0:15` — Real Google Screen):** Cursor clicks Google Search, types hotel name, loads `Official site` vs. `Vio.com` & `Booking.com` undercuts with inline delta pills.
+  2. **Cut 2 (`0:15–0:32` — AI Video Motion, Non-Visual Mechanism):** Blackened-steel wholesale pipeline splitting cleanly to `Tour Operators` while a `Sub-Agent` flange drips molten gold onto `Vio.com` (showing why bedbanks can't flip one blind switch).
+  3. **Cut 3 (`0:32–0:48` — Dossier + Clamp Shut):** `stage3-wholesaler-trace.png` compliance dossier + LOA hitting Bedbank Compliance → AI clip of the leaking sub-agent flange clamping shut while tour operators stay flowing.
+  4. **Cut 4 (`0:48–1:00` — Real Google Screen Restored):** Aggregator discount removed, `Booking.com` back at BAR parity, cursor clicks `Visit site` on `Official site` (`Keep your partners. Close the leak. Protect your rates.`).
 
 ---
 
@@ -347,6 +362,8 @@ Read-only audit of our 12 priced blueprint properties revealed why scraping `/te
 
 | Risk | Likelihood | Concrete Mitigation |
 |---|---|---|
+| **"I'll just WhatsApp my bedbank rep" DIY reflex** | High on Day 0 | Pre-empt directly in Cold Email #1: explain that bedbank compliance won't warn/block a downstream sub-agent without a full matched-term breach dossier (+ booking ref if demanded) and 72h follow-up. |
+| **3–6 month "0 Leaks" cleanliness churn** | Medium–High on single properties | Show continuous checks (`300+/mo`) & protected margin on monthly scoreboards; offer a **`R950/mo` Radar Keep-Alive** step-down tier after 90 clean days; prioritize **multi-property collections (3–15 hotels)** for 12–24+ month retention. |
 | **"Google Hotels traffic is tiny" GM objection** | High if framed poorly | Never pitch `"Google Hotels"` in subject lines or copy; frame it as **guests searching your hotel by name on Google** + downstream `Booking.com` Partner-Offer matches & ranking drops. Prioritize self-booked leisure/corporate regions over DMC-heavy lodges. |
 | **False-positive parity alerts (Non-Ref vs. Flex mismatch)** | High if unguarded | Enforce strict JSON matching on `free_cancellation_until`, meal basis, tax-inclusive ZAR total, and `>= 8%` threshold; run 10s direct spot-check on badge mismatches and dual `+21d` + `+60d–120d` date windows. |
 | **Card-float bottleneck on luxury test bookings** | High if self-funded early | Use **Tier 1 Reservations 1-Click Kit** (zero ZOBA card float) until MRR supports a dedicated corporate virtual card for Tier 2. |
