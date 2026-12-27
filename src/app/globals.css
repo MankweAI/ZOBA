@@ -189,6 +189,7 @@ main {
   height: 100%;
   object-fit: cover;
   object-position: 80% 62%;
+  filter: brightness(1.15) contrast(1.12) saturate(1.42);
   display: block;
 }
 
@@ -228,15 +229,16 @@ main {
     linear-gradient(
       90deg,
       rgba(11, 14, 20, 0.96) 0%,
-      rgba(11, 14, 20, 0.86) 38%,
-      rgba(11, 14, 20, 0.48) 56%,
-      rgba(11, 14, 20, 0.1) 74%
+      rgba(11, 14, 20, 0.86) 36%,
+      rgba(11, 14, 20, 0.38) 50%,
+      transparent 62%
     ),
     linear-gradient(
       180deg,
-      rgba(11, 14, 20, 0.25) 0%,
-      transparent 28%,
-      transparent 76%,
+      rgba(11, 14, 20, 0.22) 0%,
+      transparent 22%,
+      transparent 78%,
+      rgba(11, 14, 20, 0.78) 90%,
       var(--bg-canvas) 100%
     );
 }
@@ -1110,10 +1112,10 @@ main {
       linear-gradient(
         90deg,
         rgba(11, 14, 20, 0.94) 0%,
-        rgba(11, 14, 20, 0.78) 55%,
-        rgba(11, 14, 20, 0.56) 100%
+        rgba(11, 14, 20, 0.78) 52%,
+        rgba(11, 14, 20, 0.38) 100%
       ),
-      linear-gradient(180deg, transparent 65%, var(--bg-canvas) 100%);
+      linear-gradient(180deg, transparent 76%, var(--bg-canvas) 100%);
   }
 }
 
